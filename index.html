@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>helpdesk</title>
+
+    <!-- Tailwind via CDN (sem build) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Ionicons para <ion-icon name="send"> etc -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- Ajustes visuais básicos (scrollbar, win-dots) -->
+    <style>
+      .win-dots span{display:inline-block;width:10px;height:10px;border-radius:9999px;background:#ddd}
+      /* scrollbar clara e discreta */
+      *{scrollbar-width:thin;scrollbar-color:rgba(0,0,0,.14) transparent}
+      *::-webkit-scrollbar{width:8px;height:8px}
+      *::-webkit-scrollbar-thumb{background:rgba(0,0,0,.14);border-radius:9999px}
+      *::-webkit-scrollbar-track{background:transparent}
+    </style>
+  </head>
+  <body class="bg-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
